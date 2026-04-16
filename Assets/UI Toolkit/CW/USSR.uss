@@ -1,0 +1,41 @@
+:root {
+}
+
+.timer {
+    font-size: 70px;
+    color: rgb(132, 41, 41);
+}
+
+.winText {
+    -unity-text-align: middle-center;
+    font-size: 120px;
+    color: rgb(132, 41, 41);
+    -unity-text-outline-width: 3px;
+    -unity-text-outline-color: rgb(193, 173, 155);
+    white-space: nowrap;
+    margin-bottom: 30px;
+}
+
+.button {
+    -unity-text-align: middle-center;
+    font-size: 70px;
+    color: rgb(132, 41, 41);
+    background-color: rgb(241, 216, 194);
+    height: 65px;
+    width: 310px;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    border-bottom-right-radius: 30px;
+    border-bottom-left-radius: 30px;
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.button:last-child {
+    margin-bottom: 0;
+}
